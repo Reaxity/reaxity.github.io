@@ -251,12 +251,12 @@
     <!-- ENGLISH VERSION -->
     <section data-lang="en" lang="en" aria-label="English Privacy Policy">
       <div class="card">
-        <span class="meta-pill">Effective Date: December 25, 2026</span>
+        <span class="meta-pill">Last updated / Effective Date: 2026-12-25</span>
         <h2>1. Overview &amp; Controller</h2>
         <p>
           This Privacy Policy explains how <strong>PAC M3D</strong> (published by <strong>Reaxity</strong>, package ID:
-          <code>com.reaxity.pac_m3d</code>) collects, uses, and protects information when you use the mobile game on
-          Android.
+          <code>com.reaxity.pac_m3d</code>) collects, uses, and protects information when you use the game on Android
+          (and, where available, on the Web).
         </p>
         <p><strong>Controller / Developer Contact:</strong></p>
         <ul>
@@ -266,7 +266,8 @@
         </ul>
         <p>
           You can play PAC M3D locally without creating an account or signing in. An optional Google Sign-In account is
-          available solely if you choose to enable Premium cloud features and participate in online leaderboards.
+          available solely if you choose to enable cloud features and participate in online leaderboards (when standard
+          gameplay settings are active).
         </p>
       </div>
 
@@ -274,36 +275,42 @@
         <h2>2. Local App Data (SharedPreferences)</h2>
         <p>
           To provide core gameplay features and save your preferences on your device, PAC M3D stores the following data
-          locally using Android <code>SharedPreferences</code>:
+          locally using Android <code>SharedPreferences</code> (or browser local storage on the Web):
         </p>
         <ul>
           <li>Personal highscores and game progress</li>
           <li>Audio settings (music on/off and volume)</li>
-          <li>Soundtrack selection, loop mode, and shuffle mode</li>
+          <li>Soundtrack selection, loop mode, and shuffle mode (all 5 in-app soundtracks are free to play inside the app)</li>
           <li>Sound effects (SFX) settings (on/off and volume)</li>
           <li>Selected app language (11 supported languages: English, Spanish, French, Simplified Chinese, Japanese, Korean, Indonesian, Portuguese, Italian, German, and Arabic)</li>
-          <li>Gameplay settings (start level and extra enemies per level)</li>
+          <li>Gameplay settings (start level, enemy speed, and extra enemies per level)</li>
           <li>Tutorial / onboarding completion progress</li>
-          <li>Locally cached in-app purchase entitlements (Remove Ads, Soundtracks, Level 7+ Unlock, Edge Laser)</li>
+          <li>Locally cached in-app purchase entitlements (Remove Ads, Individual Soundtrack Downloads, Level 7+ Unlock, Edge Laser, and Premium Bundle)</li>
           <li>Local country and continent preference for leaderboard display</li>
         </ul>
         <p>
           These local preferences stay on your device unless you choose to sign in and upload scores to the cloud
           leaderboards described in Section&nbsp;3. You can erase all local app data at any time by clearing the
-          app&rsquo;s storage in Android Settings or uninstalling PAC M3D.
+          app&rsquo;s storage in Android Settings (or browser storage on the Web) or uninstalling PAC M3D.
         </p>
       </div>
 
       <div class="card">
         <h2>3. Optional Account &amp; Cloud Leaderboards (Firebase)</h2>
         <p>
-          For optional Premium features and online leaderboards (Country, Continent, and World rankings), PAC M3D uses
+          For optional cloud features and online leaderboards (Country, Continent, and World rankings), PAC M3D uses
           <strong>Firebase Authentication (with Google Sign-In)</strong> and <strong>Cloud Firestore</strong>
           (database ID: <code>pac-m3d-db</code>), services provided by Google LLC / Google Ireland Limited (Gordon
           House, Barrow Street, Dublin 4, Ireland).
         </p>
         <p>
-          Signing in is completely optional. If you choose to sign in with Google, the following data is processed:
+          Signing in is completely optional. To keep rankings fair, submitting scores to online highscores requires
+          <strong>standard gameplay settings</strong>: default start level (<code>1</code>), default enemy speed
+          (<code>100%</code>), and <code>0</code> extra enemies per level. Runs played with custom gameplay settings
+          are stored locally only and are not uploaded to the online leaderboards.
+        </p>
+        <p>
+          If you choose to sign in with Google, the following data is processed:
         </p>
         <ul>
           <li>
@@ -338,9 +345,9 @@
       <div class="card">
         <h2>4. Advertising (Google AdMob &amp; Google UMP Consent SDK)</h2>
         <p>
-          Unless you purchase the <em>Remove Ads</em> upgrade, PAC M3D displays a top banner advertisement via
-          <strong>Google AdMob</strong>, a service provided by Google LLC / Google Ireland Limited (Gordon House,
-          Barrow Street, Dublin 4, Ireland).
+          Unless you purchase the <em>Remove Ads</em> upgrade or the <em>Premium Bundle</em>, PAC M3D displays a top
+          banner advertisement via <strong>Google AdMob</strong>, a service provided by Google LLC / Google Ireland
+          Limited (Gordon House, Barrow Street, Dublin 4, Ireland).
         </p>
         <p>
           Depending on your region and consent choices, AdMob may collect and process:
@@ -381,13 +388,35 @@
       <div class="card">
         <h2>5. In-App Purchases (Google Play Billing)</h2>
         <p>
-          PAC M3D offers optional non-consumable in-app purchases:
+          All <strong>5 in-app soundtracks</strong> (<em>Celestial Echoes</em>, <em>Cloud Labyrinth</em>,
+          <em>Neon Arcade 1</em>, <em>Neon Horizon 1</em>, and <em>Neon Orbit 1</em>) are <strong>free to play inside
+          the app</strong>, including loop and shuffle modes.
+        </p>
+        <p>
+          PAC M3D offers the following optional, non-consumable in-app purchases. Live prices are loaded dynamically
+          from the <strong>Google Play Store</strong> in your local currency; the EUR reference prices below are
+          provided for convenience and may vary by region or applicable taxes:
         </p>
         <ul>
-          <li><strong>Remove Ads</strong> (<code>pac_m3d_remove_ads</code>)</li>
-          <li><strong>Soundtracks</strong> (<code>pac_m3d_soundtracks</code>)</li>
-          <li><strong>Level 7+ Unlock</strong> (<code>pac_m3d_level_7_plus</code>)</li>
-          <li><strong>Edge Laser</strong> (<code>pac_m3d_edge_laser</code>)</li>
+          <li><strong>Remove Ads</strong> (<code>pac_m3d_remove_ads</code>) &mdash; EUR reference price: &euro;2.99</li>
+          <li>
+            <strong>Individual Soundtrack Downloads</strong> &mdash; EUR reference price: &euro;0.99 each (unlocks
+            local <code>.m4a</code> export for the respective track):
+            <ul>
+              <li><em>Celestial Echoes</em> (<code>pac_m3d_dl_celestial_echoes</code>)</li>
+              <li><em>Cloud Labyrinth</em> (<code>pac_m3d_dl_cloud_labyrinth</code>)</li>
+              <li><em>Neon Arcade 1</em> (<code>pac_m3d_dl_neon_arcade_1</code>)</li>
+              <li><em>Neon Horizon 1</em> (<code>pac_m3d_dl_neon_horizon_1</code>)</li>
+              <li><em>Neon Orbit 1</em> (<code>pac_m3d_dl_neon_orbit_1</code>)</li>
+            </ul>
+          </li>
+          <li><strong>Level 7+ Unlock</strong> (<code>pac_m3d_level_7_plus</code>) &mdash; EUR reference price: &euro;2.99</li>
+          <li><strong>Edge Laser</strong> (<code>pac_m3d_edge_laser</code>) &mdash; EUR reference price: &euro;2.99</li>
+          <li>
+            <strong>Premium Bundle</strong> (<code>pac_m3d_premium_bundle</code>) &mdash; EUR reference price:
+            &euro;4.99 (unlocks <strong>all</strong> in-app purchases: Remove Ads, Level 7+ Unlock, Edge Laser, and all
+            5 individual soundtrack downloads)
+          </li>
         </ul>
         <p>
           All payments, tax calculations, receipts, and purchase restorations are processed solely by
@@ -398,7 +427,31 @@
       </div>
 
       <div class="card">
-        <h2>6. Legal Basis &amp; GDPR Rights</h2>
+        <h2>6. Local Soundtrack Export (.m4a)</h2>
+        <p>
+          After purchasing an individual soundtrack download or the <em>Premium Bundle</em>, you can export the
+          unlocked bundled track(s) as local <code>.m4a</code> audio files. Export is triggered <strong>strictly on
+          your explicit tap</strong> on the download action.
+        </p>
+        <ul>
+          <li>
+            <strong>Android (<code>MediaStore</code>):</strong> On Android 10 (API 29) and newer, PAC M3D saves only
+            the selected <code>.m4a</code> file to <code>Music/PAC M3D/</code> using Android&rsquo;s
+            <code>MediaStore</code> API. On older Android versions (below API 29), the file is saved to the
+            app-specific external music folder (<code>Music/PAC M3D/</code>) and indexed with the system media scanner.
+            PAC M3D requests <strong>no broad storage permissions</strong> (such as all-files access or read/write
+            external storage permissions) and <strong>does not read, scan, modify, or upload any other user files</strong>.
+          </li>
+          <li>
+            <strong>Web (Browser Download):</strong> On the Web version, tapping download initiates a standard
+            client-side browser download of the selected <code>.m4a</code> file directly from the app&rsquo;s bundled
+            asset. No files are uploaded to any server.
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>7. Legal Basis &amp; GDPR Rights</h2>
         <p>
           Under the EU General Data Protection Regulation (GDPR), we process data on the following legal bases:
         </p>
@@ -408,7 +461,8 @@
           </li>
           <li>
             <strong>Performance of a contract / requested service (Art. 6(1)(b) GDPR):</strong> Local gameplay storage,
-            in-app purchase fulfillment via Google Play Billing, and optional Google Sign-In / cloud leaderboards.
+            in-app purchase fulfillment via Google Play Billing, user-initiated local <code>.m4a</code> soundtrack
+            export, and optional Google Sign-In / cloud leaderboards (under standard gameplay settings).
           </li>
           <li>
             <strong>Legitimate interests (Art. 6(1)(f) GDPR):</strong> Saving local preferences, service security,
@@ -431,12 +485,16 @@
       </div>
 
       <div class="card">
-        <h2>7. Data Retention &amp; Security</h2>
+        <h2>8. Data Retention &amp; Security</h2>
         <p>
-          Local app data remains on your device until you clear PAC M3D&rsquo;s storage or uninstall the app. Optional
-          cloud account and leaderboard records in Firebase Authentication and Cloud Firestore (<code>pac-m3d-db</code>)
-          are retained while your account remains active or until you request deletion. Data processed by Google AdMob
-          or Google Play Billing is retained under Google&rsquo;s applicable retention policies.
+          Local app data remains on your device until you clear PAC M3D&rsquo;s storage or uninstall the app. Exported
+          <code>.m4a</code> soundtrack files saved to <code>Music/PAC M3D/</code> via <code>MediaStore</code> on
+          Android 10+ (or downloaded via your browser on the Web) remain on your device until you delete them manually;
+          on Android 9 and below, files in the app-specific external music directory are removed when the app is
+          uninstalled. Optional cloud account and leaderboard records in Firebase Authentication and Cloud Firestore
+          (<code>pac-m3d-db</code>) are retained while your account remains active or until you request deletion. Data
+          processed by Google AdMob or Google Play Billing is retained under Google&rsquo;s applicable retention
+          policies.
         </p>
         <p>
           We apply technical and organizational safeguards to protect your information: network communications with
@@ -453,7 +511,7 @@
       </div>
 
       <div class="card">
-        <h2>8. Children&rsquo;s Privacy</h2>
+        <h2>9. Children&rsquo;s Privacy</h2>
         <p>
           PAC M3D is intended for a general audience aged <strong>13 years and older</strong> and is
           <strong>not directed at children under 13</strong> (or under the equivalent minimum age of digital consent in
@@ -464,11 +522,11 @@
       </div>
 
       <div class="card">
-        <h2>9. Changes to This Policy &amp; Contact</h2>
+        <h2>10. Changes to This Policy &amp; Contact</h2>
         <p>
           We may update this Privacy Policy from time to time to reflect app updates, new features, future platform
-          releases, or legal requirements. The effective date at the top of this page always indicates the most recent
-          version.
+          releases, or legal requirements. The last updated / effective date at the top of this page always indicates
+          the most recent version.
         </p>
         <p>
           If you have questions about this Privacy Policy, your data, or deletion requests, please contact:
@@ -484,12 +542,12 @@
     <!-- GERMAN VERSION -->
     <section data-lang="de" lang="de" aria-label="Deutsche Datenschutzerklärung">
       <div class="card">
-        <span class="meta-pill">Stand / G&uuml;ltig ab: 25. Dezember 2026</span>
+        <span class="meta-pill">Stand / G&uuml;ltig ab: 2026-12-25</span>
         <h2>1. &Uuml;berblick &amp; Verantwortlicher</h2>
         <p>
           Diese Datenschutzerkl&auml;rung erl&auml;utert, wie <strong>PAC M3D</strong> (herausgegeben von
           <strong>Reaxity</strong>, Paket-ID: <code>com.reaxity.pac_m3d</code>) personenbezogene Daten bei der Nutzung
-          des Mobile-Spiels auf Android erhebt, verwendet und sch&uuml;tzt.
+          des Spiels auf Android (sowie, sofern verf&uuml;gbar, im Web) erhebt, verwendet und sch&uuml;tzt.
         </p>
         <p><strong>Verantwortlicher / Entwicklerkontakt:</strong></p>
         <ul>
@@ -499,8 +557,8 @@
         </ul>
         <p>
           PAC M3D kann vollst&auml;ndig lokal ohne Registrierung oder Anmeldung gespielt werden. Eine optionale
-          Anmeldung per Google Sign-In steht ausschlie&szlig;lich f&uuml;r Premium-Cloud-Funktionen und Online-Bestenlisten
-          zur Verf&uuml;gung.
+          Anmeldung per Google Sign-In steht ausschlie&szlig;lich f&uuml;r Cloud-Funktionen und Online-Bestenlisten
+          zur Verf&uuml;gung (bei aktiven Standard-Spieleinstellungen).
         </p>
       </div>
 
@@ -508,38 +566,45 @@
         <h2>2. Lokale App-Daten (SharedPreferences)</h2>
         <p>
           F&uuml;r den Spielbetrieb und Ihre pers&ouml;nlichen Einstellungen speichert PAC M3D folgende Daten lokal auf
-          Ihrem Ger&auml;t mithilfe von Android <code>SharedPreferences</code>:
+          Ihrem Ger&auml;t mithilfe von Android <code>SharedPreferences</code> (bzw. im lokalen Browser-Speicher im
+          Web):
         </p>
         <ul>
           <li>Pers&ouml;nliche Highscores und Spielstand / Spielfortschritt</li>
           <li>Audio-Einstellungen (Musik an/aus und Lautst&auml;rke)</li>
-          <li>Soundtrack-Auswahl, Loop-Modus und Zufallswiedergabe (Shuffle)</li>
+          <li>Soundtrack-Auswahl, Loop-Modus und Zufallswiedergabe (Shuffle) &ndash; alle 5 In-App-Soundtracks sind kostenlos in der App abspielbar</li>
           <li>Soundeffekt-Einstellungen / SFX (an/aus und Lautst&auml;rke)</li>
           <li>Ausgew&auml;hlte App-Sprache (11 Sprachen: Englisch, Spanisch, Franz&ouml;sisch, Chinesisch vereinfacht, Japanisch, Koreanisch, Indonesisch, Portugiesisch, Italienisch, Deutsch und Arabisch)</li>
-          <li>Spieleinstellungen (Start-Level und zus&auml;tzliche Gegner pro Level)</li>
+          <li>Spieleinstellungen (Start-Level, Gegner-Tempo und zus&auml;tzliche Gegner pro Level)</li>
           <li>Fortschritt des Tutorials / Onboardings</li>
-          <li>Lokal zwischengespeicherte Kaufberechtigungen (Werbung entfernen, Soundtracks, Level 7+ Freischaltung, Edge Laser)</li>
+          <li>Lokal zwischengespeicherte Kaufberechtigungen (Werbung entfernen, einzelne Soundtrack-Downloads, Level 7+ Freischaltung, Edge-Laser sowie Premium-Paket)</li>
           <li>Lokale L&auml;nder- und Kontinent-Pr&auml;ferenz f&uuml;r die Bestenlisten-Anzeige</li>
         </ul>
         <p>
           Diese Daten verbleiben auf Ihrem Ger&auml;t, sofern Sie sich nicht freiwillig anmelden und Punktzahlen an die
           in Abschnitt&nbsp;3 beschriebenen Cloud-Bestenlisten &uuml;bermitteln. Sie k&ouml;nnen alle lokalen App-Daten
-          jederzeit l&ouml;schen, indem Sie in den Android-Einstellungen den App-Speicher leeren oder PAC M3D
-          deinstallieren.
+          jederzeit l&ouml;schen, indem Sie in den Android-Einstellungen den App-Speicher leeren (bzw. im Web den
+          Browser-Speicher l&ouml;schen) oder PAC M3D deinstallieren.
         </p>
       </div>
 
       <div class="card">
         <h2>3. Optionales Konto &amp; Cloud-Bestenlisten (Firebase)</h2>
         <p>
-          F&uuml;r optionale Premium-Funktionen und Online-Bestenlisten (Land-, Kontinent- und Welt-Rangliste) nutzt
+          F&uuml;r optionale Cloud-Funktionen und Online-Bestenlisten (Land-, Kontinent- und Welt-Rangliste) nutzt
           PAC M3D <strong>Firebase Authentication (mit Google Sign-In)</strong> und <strong>Cloud Firestore</strong>
           (Datenbank-ID: <code>pac-m3d-db</code>), Dienste der Google LLC bzw. Google Ireland Limited (Gordon House,
           Barrow Street, Dublin 4, Irland).
         </p>
         <p>
-          Die Anmeldung ist vollst&auml;ndig freiwillig. Wenn Sie sich mit Google anmelden, werden folgende Daten
-          verarbeitet:
+          Die Anmeldung ist vollst&auml;ndig freiwillig. F&uuml;r faire Ranglisten erfordert die &Uuml;bermittlung von
+          Online-Highscores die <strong>Standard-Spieleinstellungen</strong>: Standard-Start-Level (<code>1</code>),
+          Standard-Gegner-Tempo (<code>100&nbsp;%</code>) und <code>0</code> zus&auml;tzliche Gegner pro Level. Spiele
+          mit angepassten Gameplay-Einstellungen werden ausschlie&szlig;lich lokal gespeichert und nicht an die
+          Online-Bestenlisten &uuml;bermittelt.
+        </p>
+        <p>
+          Wenn Sie sich mit Google anmelden, werden folgende Daten verarbeitet:
         </p>
         <ul>
           <li>
@@ -574,9 +639,9 @@
       <div class="card">
         <h2>4. Werbung (Google AdMob &amp; Google UMP Consent SDK)</h2>
         <p>
-          Sofern Sie nicht das Upgrade <em>Werbung entfernen</em> erwerben, zeigt PAC M3D oben im Spiel ein Werbebanner
-          &uuml;ber <strong>Google AdMob</strong> an, einen Dienst der Google LLC bzw. Google Ireland Limited (Gordon
-          House, Barrow Street, Dublin 4, Irland).
+          Sofern Sie nicht das Upgrade <em>Werbung entfernen</em> oder das <em>Premium-Paket</em> erwerben, zeigt
+          PAC M3D oben im Spiel ein Werbebanner &uuml;ber <strong>Google AdMob</strong> an, einen Dienst der Google LLC
+          bzw. Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Irland).
         </p>
         <p>
           Abh&auml;ngig von Ihrer Region und Ihrer Einwilligungsentscheidung kann AdMob folgende Daten verarbeiten:
@@ -619,13 +684,35 @@
       <div class="card">
         <h2>5. In-App-K&auml;ufe (Google Play Billing)</h2>
         <p>
-          PAC M3D bietet optionale, nicht-verbrauchbare In-App-K&auml;ufe an:
+          Alle <strong>5 In-App-Soundtracks</strong> (<em>Celestial Echoes</em>, <em>Cloud Labyrinth</em>,
+          <em>Neon Arcade 1</em>, <em>Neon Horizon 1</em> und <em>Neon Orbit 1</em>) sind <strong>kostenlos in der App
+          abspielbar</strong>, einschlie&szlig;lich Loop- und Zufallswiedergabe (Shuffle).
+        </p>
+        <p>
+          PAC M3D bietet folgende optionale, nicht-verbrauchbare In-App-K&auml;ufe an. Die aktuellen Preise werden
+          dynamisch aus dem <strong>Google Play Store</strong> in Ihrer Landesw&auml;hrung geladen; die folgenden
+          EUR-Referenzpreise dienen der Orientierung und k&ouml;nnen je nach Region oder Steuern abweichen:
         </p>
         <ul>
-          <li><strong>Werbung entfernen</strong> (<code>pac_m3d_remove_ads</code>)</li>
-          <li><strong>Soundtracks</strong> (<code>pac_m3d_soundtracks</code>)</li>
-          <li><strong>Level 7+ Freischaltung</strong> (<code>pac_m3d_level_7_plus</code>)</li>
-          <li><strong>Edge Laser</strong> (<code>pac_m3d_edge_laser</code>)</li>
+          <li><strong>Werbung entfernen</strong> (<code>pac_m3d_remove_ads</code>) &mdash; EUR-Referenzpreis: 2,99&nbsp;&euro;</li>
+          <li>
+            <strong>Einzelne Soundtrack-Downloads</strong> &mdash; EUR-Referenzpreis: je 0,99&nbsp;&euro; (schaltet den
+            lokalen <code>.m4a</code>-Export des jeweiligen Tracks frei):
+            <ul>
+              <li><em>Celestial Echoes</em> (<code>pac_m3d_dl_celestial_echoes</code>)</li>
+              <li><em>Cloud Labyrinth</em> (<code>pac_m3d_dl_cloud_labyrinth</code>)</li>
+              <li><em>Neon Arcade 1</em> (<code>pac_m3d_dl_neon_arcade_1</code>)</li>
+              <li><em>Neon Horizon 1</em> (<code>pac_m3d_dl_neon_horizon_1</code>)</li>
+              <li><em>Neon Orbit 1</em> (<code>pac_m3d_dl_neon_orbit_1</code>)</li>
+            </ul>
+          </li>
+          <li><strong>Level 7+ Freischaltung</strong> (<code>pac_m3d_level_7_plus</code>) &mdash; EUR-Referenzpreis: 2,99&nbsp;&euro;</li>
+          <li><strong>Edge-Laser</strong> (<code>pac_m3d_edge_laser</code>) &mdash; EUR-Referenzpreis: 2,99&nbsp;&euro;</li>
+          <li>
+            <strong>Premium-Paket</strong> (<code>pac_m3d_premium_bundle</code>) &mdash; EUR-Referenzpreis:
+            4,99&nbsp;&euro; (schaltet <strong>alle</strong> In-App-K&auml;ufe frei: Werbung entfernen, Level 7+
+            Freischaltung, Edge-Laser sowie alle 5 einzelnen Soundtrack-Downloads)
+          </li>
         </ul>
         <p>
           S&auml;mtliche Zahlungen, Steuerberechnungen, Belege und die Wiederherstellung von K&auml;ufen erfolgen
@@ -637,7 +724,32 @@
       </div>
 
       <div class="card">
-        <h2>6. Rechtsgrundlagen &amp; Ihre Rechte nach der DSGVO</h2>
+        <h2>6. Lokaler Soundtrack-Export (.m4a)</h2>
+        <p>
+          Nach dem Kauf eines einzelnen Soundtrack-Downloads oder des <em>Premium-Pakets</em> k&ouml;nnen Sie den bzw.
+          die freigeschalteten Tracks als lokale <code>.m4a</code>-Audiodatei exportieren. Der Export erfolgt
+          <strong>ausschlie&szlig;lich nach Ihrem ausdr&uuml;cklichen Antippen</strong> der Download-Schaltfl&auml;che.
+        </p>
+        <ul>
+          <li>
+            <strong>Android (<code>MediaStore</code>):</strong> Ab Android 10 (API 29) speichert PAC M3D ausschlie&szlig;lich
+            die ausgew&auml;hlte <code>.m4a</code>-Datei &uuml;ber die Android-<code>MediaStore</code>-API im Ordner
+            <code>Music/PAC M3D/</code>. Auf &auml;lteren Android-Versionen (unter API 29) wird die Datei im
+            App-spezifischen externen Musikordner (<code>Music/PAC M3D/</code>) abgelegt und &uuml;ber den
+            Medienscanner indiziert. PAC M3D fordert <strong>keine weitreichenden Speicherberechtigungen</strong> an
+            (wie Vollzugriff auf alle Dateien oder allgemeine Lese-/Schreibrechte) und <strong>liest, scannt,
+            ver&auml;ndert oder &uuml;bertr&auml;gt keine anderen Nutzerdateien</strong>.
+          </li>
+          <li>
+            <strong>Web (Browser-Download):</strong> In der Web-Version startet der Klick auf Download einen regul&auml;ren
+            clientseitigen Browser-Download der ausgew&auml;hlten <code>.m4a</code>-Datei direkt aus der in der App
+            enthaltenen Audiodatei. Es werden keine Dateien auf einen Server hochgeladen.
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>7. Rechtsgrundlagen &amp; Ihre Rechte nach der DSGVO</h2>
         <p>
           Nach der Datenschutz-Grundverordnung (DSGVO) erfolgt die Datenverarbeitung auf folgenden Rechtsgrundlagen:
         </p>
@@ -648,8 +760,9 @@
           </li>
           <li>
             <strong>Vertragserf&uuml;llung / gew&uuml;nschte Dienstleistung (Art. 6 Abs. 1 lit. b DSGVO):</strong>
-            Lokale Spielspeicherung, Abwicklung von In-App-K&auml;ufen &uuml;ber Google Play Billing sowie optionales
-            Google Sign-In / Cloud-Bestenlisten.
+            Lokale Spielspeicherung, Abwicklung von In-App-K&auml;ufen &uuml;ber Google Play Billing, nutzerseitig
+            ausgel&ouml;ster lokaler <code>.m4a</code>-Soundtrack-Export sowie optionales Google Sign-In /
+            Cloud-Bestenlisten (bei Standard-Spieleinstellungen).
           </li>
           <li>
             <strong>Berechtigte Interessen (Art. 6 Abs. 1 lit. f DSGVO):</strong> Speicherung lokaler Einstellungen,
@@ -673,13 +786,16 @@
       </div>
 
       <div class="card">
-        <h2>7. Speicherdauer &amp; Datensicherheit</h2>
+        <h2>8. Speicherdauer &amp; Datensicherheit</h2>
         <p>
           Lokale App-Daten verbleiben auf Ihrem Ger&auml;t, bis Sie den App-Speicher leeren oder PAC M3D deinstallieren.
-          Optionale Kontodaten und Bestenlisten-Eintr&auml;ge in Firebase Authentication und Cloud Firestore
-          (<code>pac-m3d-db</code>) bleiben gespeichert, solange Ihr Konto aktiv ist oder bis Sie deren L&ouml;schung
-          beantragen. F&uuml;r von Google AdMob oder Google Play Billing verarbeitete Daten gelten die jeweiligen
-          Speicherfristen von Google.
+          Exportierte <code>.m4a</code>-Soundtrack-Dateien, die ab Android 10 &uuml;ber <code>MediaStore</code> unter
+          <code>Music/PAC M3D/</code> gespeichert (bzw. im Web &uuml;ber den Browser heruntergeladen) wurden, verbleiben
+          auf Ihrem Ger&auml;t, bis Sie sie manuell l&ouml;schen; unter Android 9 und &auml;lter werden Dateien im
+          App-spezifischen externen Musikordner bei der Deinstallation entfernt. Optionale Kontodaten und
+          Bestenlisten-Eintr&auml;ge in Firebase Authentication und Cloud Firestore (<code>pac-m3d-db</code>) bleiben
+          gespeichert, solange Ihr Konto aktiv ist oder bis Sie deren L&ouml;schung beantragen. F&uuml;r von Google
+          AdMob oder Google Play Billing verarbeitete Daten gelten die jeweiligen Speicherfristen von Google.
         </p>
         <p>
           Wir setzen technische und organisatorische Ma&szlig;nahmen zum Schutz Ihrer Daten ein: Die Kommunikation mit
@@ -696,7 +812,7 @@
       </div>
 
       <div class="card">
-        <h2>8. Datenschutz f&uuml;r Kinder (ab 13 Jahren)</h2>
+        <h2>9. Datenschutz f&uuml;r Kinder (ab 13 Jahren)</h2>
         <p>
           PAC M3D richtet sich an Personen ab <strong>13 Jahren</strong> und ist
           <strong>nicht f&uuml;r Kinder unter 13 Jahren bestimmt</strong> (bzw. unter dem jeweiligen gesetzlichen
@@ -708,11 +824,11 @@
       </div>
 
       <div class="card">
-        <h2>9. &Auml;nderungen dieser Datenschutzerkl&auml;rung &amp; Kontakt</h2>
+        <h2>10. &Auml;nderungen dieser Datenschutzerkl&auml;rung &amp; Kontakt</h2>
         <p>
           Wir k&ouml;nnen diese Datenschutzerkl&auml;rung gelegentlich aktualisieren, um App-Updates, neue Funktionen,
-          zuk&uuml;nftige Plattform-Versionen oder rechtliche Anforderungen abzubilden. Das Datum oben auf dieser Seite
-          zeigt stets die aktuell g&uuml;ltige Fassung an.
+          zuk&uuml;nftige Plattform-Versionen oder rechtliche Anforderungen abzubilden. Das oben auf dieser Seite
+          angegebene Stand- bzw. Aktualisierungsdatum zeigt stets die aktuell g&uuml;ltige Fassung an.
         </p>
         <p>
           Bei Fragen zu dieser Datenschutzerkl&auml;rung, Ihren Daten oder L&ouml;schanfragen wenden Sie sich bitte an:
